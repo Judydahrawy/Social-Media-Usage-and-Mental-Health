@@ -30,4 +30,4 @@ This data analysis project explores the relationship between social media habits
 - Mindless scrolling frequency significantly predicts increased worry.  
 - Visualizations highlight dose-response relationships between usage and mental health.  
 
-## Repository Structure
+
